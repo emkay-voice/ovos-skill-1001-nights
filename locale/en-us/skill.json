@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-1001-nights.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-1001-nights",
+  "package_name": "ovos-skill-1001-nights",
+  "pip_spec": "ovos-skill-1001-nights",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "1001 Nights (provider)",
+  "description": "Tales from the Thousand and One Nights, read from Wikisource. Provider for ovos-common-reading-pipeline-plugin. No standalone voice interface.",
+  "examples": [
+    "Tell me a story from the arabian nights",
+    "Read me a story from one thousand and one nights"
+  ],
+  "tags": [
+    "entertainment",
+    "stories",
+    "fairytales",
+    "arabian-nights",
+    "wikisource",
+    "provider"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-1001-nights/main/story-512.png"
+}

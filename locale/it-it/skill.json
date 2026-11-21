@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-1001-nights.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-1001-nights",
+  "package_name": "ovos-skill-1001-nights",
+  "pip_spec": "ovos-skill-1001-nights",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Le mille e una notte (fornitore)",
+  "description": "Racconti delle Mille e una notte, letti da Wikisource. Fornitore per ovos-common-reading-pipeline-plugin. Senza interfaccia vocale autonoma.",
+  "examples": [
+    "Raccontami una storia delle mille e una notte",
+    "Leggimi una fiaba delle mille e una notte"
+  ],
+  "tags": [
+    "entertainment",
+    "stories",
+    "fairytales",
+    "arabian-nights",
+    "wikisource",
+    "provider"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-1001-nights/main/story-512.png"
+}

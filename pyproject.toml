@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-1001-nights"
+version = "0.1.0"
+description = "Tales from the Thousand and One Nights (Wikisource) provider for ovos-common-reading-pipeline-plugin. No standalone voice interface."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "fairytales", "arabian-nights", "1001-nights", "wikisource", "storytelling", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Home Automation",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "requests",
+    "beautifulsoup4",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-1001-nights"
+Issues = "https://github.com/emkay-voice/ovos-skill-1001-nights/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-1001-nights/main/story-512.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-1001-nights.emkay-voice" = "ovos_skill_1001_nights:ArabianNights"
+
+[tool.setuptools]
+packages = ["ovos_skill_1001_nights"]
+
+[tool.setuptools.package-dir]
+ovos_skill_1001_nights = ""
+
+[tool.setuptools.package-data]
+ovos_skill_1001_nights = ["locale/**/*", "*.png"]
