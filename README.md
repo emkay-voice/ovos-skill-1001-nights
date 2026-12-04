@@ -117,3 +117,7 @@ transcribe and proofread the public-domain editions.
 
 ## Tags
 #stories #fairytales #arabiannights #1001nights #wikisource #provider
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
