@@ -1,4 +1,4 @@
-# <img src='story-512.png' card_color='#40DBB0' width='50' height='50' style='vertical-align:bottom'/> 1001 Nights (provider)
+# <img src='story-512.png' card_color='#2BB39A' width='50' height='50' style='vertical-align:bottom'/> 1001 Nights (provider)
 
 A *provider* skill for [ovos-common-reading-pipeline-plugin](https://github.com/andlo/ovos-common-reading-pipeline-plugin),
 delivering tales from the Thousand and One Nights – Ali Baba, Aladdin,
