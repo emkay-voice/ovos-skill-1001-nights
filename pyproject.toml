@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-1001-nights"
-version = "0.1.1"
+version = "0.1.2"
 description = "Tales from the Thousand and One Nights (Wikisource) provider for ovos-common-reading-pipeline-plugin. No standalone voice interface."
 readme = "README.md"
 license = {text = "Apache-2.0"}
