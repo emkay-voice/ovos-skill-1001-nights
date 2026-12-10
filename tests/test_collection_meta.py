@@ -40,7 +40,12 @@ def test_french_alias_matches_french_phrasing(skill, monkeypatch):
 
 
 def test_every_language_has_a_wikisource_collection_and_a_locale(skill):
+    """A language with a collection.voc has a Wikisource edition and the
+    other way round. A locale with only skill.json (the store's text in a
+    language Wikisource has no edition in, e.g. da-dk) doesn't count."""
     import os
     from conftest import skill_module
-    locales = {name.split("-")[0] for name in os.listdir(os.path.join(skill.res_dir, "locale"))}
+    locale = os.path.join(skill.res_dir, "locale")
+    locales = {name.split("-")[0] for name in os.listdir(locale)
+               if os.path.isfile(os.path.join(locale, name, "collection.voc"))}
     assert locales == set(skill_module.WIKISOURCE_COLLECTIONS)

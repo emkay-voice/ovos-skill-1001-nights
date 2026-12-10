@@ -1,0 +1,20 @@
+{
+  "skill_id": "ovos-skill-1001-nights.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-1001-nights",
+  "package_name": "ovos-skill-1001-nights",
+  "pip_spec": "ovos-skill-1001-nights",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Tusind og én nat (udbyder)",
+  "description": "Eventyr fra Tusind og én nat, læst fra Wikisource. Udbyder til ovos-common-reading-pipeline-plugin. Ingen selvstændig stemmegrænseflade. Findes på engelsk, fransk og italiensk – Wikisource har ingen dansk udgave.",
+  "examples": [],
+  "tags": [
+    "entertainment",
+    "stories",
+    "fairytales",
+    "arabian-nights",
+    "wikisource",
+    "provider"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-1001-nights/main/story-512.png"
+}
