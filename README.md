@@ -50,7 +50,7 @@ Danish, German, Spanish, Dutch and Portuguese have no edition of the
 Nights on Wikisource yet that can be used here. Det Kgl. Bibliotek has
 digitised old public-domain Danish editions (e.g. *Tusinde og Een Nat*,
 1852–54) – once one of them is proofread onto Danish Wikisource, adding
-it here is one line in `WIKISOURCE_COLLECTIONS` and a `locale/da-dk`
+it here is one line in `WIKISOURCE_COLLECTIONS` and a `locale/da-DK`
 folder.
 
 ## Languages
