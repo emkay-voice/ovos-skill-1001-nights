@@ -74,7 +74,7 @@ def skill(tmp_path, monkeypatch):
     s.index = {}
     s._story_text_cache = {}
     s.__dict__["_wikisource"] = FakeWikisource()
-    # matches locale/en-us/collection.voc + collection_meta.json - most
+    # matches locale/en-US/collection.voc + collection_meta.json - most
     # tests don't exercise _load_collection_meta() itself, they just
     # need these pre-populated the way initialize() would leave them
     s._collection_aliases = ["arabian nights", "the arabian nights", "one thousand and one nights",
