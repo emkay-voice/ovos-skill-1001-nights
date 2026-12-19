@@ -1,0 +1,25 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.common_reading.fetch_content.response:
+    when: answers with the text of the chosen item, in paragraphs
+    data: '{paragraphs}'
+  ovos.common_reading.pong:
+    when: cheap 'is anyone there?' reply – no index lookup
+    data: '{collection, skill_id}'
+  ovos.common_reading.search.response:
+    when: answers a common-reading search with what this provider has
+    data: '{author, collection, confidence, content_id, skill_id, source, title}'
+  ovos.common_reading.vocabulary:
+    when: one ovos.common_reading.vocabulary per language served (and asked for, when the pipeline named languages)
+    data: '{remove, skill_id}'
+listens:
+  ovos.common_reading.fetch_content.{self.skill_id}:
+    does: fetches the text of the chosen item
+  ovos.common_reading.ping:
+    does: cheap 'is anyone there?' reply – no index lookup
+  ovos.common_reading.search:
+    does: searches its collection for what was asked to be read
+  ovos.common_reading.vocabulary.get:
+    does: announces the words its collections can be asked for by
